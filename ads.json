@@ -2,7 +2,7 @@
 {
   "schemaVersion": 1,
   "enabled": true,
-  "initialDelaySeconds": 5,
+  "initialDelaySeconds": 3,
   "showDurationSeconds": 20,
   "repeatEverySeconds": 10,
   "countdown": {
