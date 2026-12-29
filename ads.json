@@ -1,3 +1,4 @@
+
 {
   "schemaVersion": 1,
   "enabled": true,
@@ -28,7 +29,7 @@
         {
           "type": "video",
           "enabled": true,
-          "src": "https://boktoss2345.github.io/Offline-Video-Player-and-Playlist-Manager-423546/assets/video274.mp4",
+          "src": "https://boktoss2345.github.io/Video-Library-Manager-Local-Explorer-5664Y6/assets/video274.mp4",
           "autoplay": true,
           "loop": true,
           "muted": true,
@@ -38,7 +39,7 @@
           "contentScale": "fit",
           "cornerRadiusDp": 24,
           "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0DC5QZLH7"
+          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0H7SBR4MW"
         },
         {
           "type": "button",
@@ -53,7 +54,7 @@
           "cornerRadiusDp": 16,
           "gravity": "center",
           "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0DC5QZLH7"
+          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0H7SBR4MW"
         },
         {
           "type": "countdown",
@@ -72,7 +73,7 @@
         {
           "type": "video",
           "enabled": true,
-          "src": "https://boktoss2345.github.io/Offline-Video-Player-and-Playlist-Manager-423546/assets/video280.mp4",
+          "src": "https://boktoss2345.github.io/Video-Library-Manager-Local-Explorer-5664Y6/assets/video280.mp4",
           "autoplay": true,
           "loop": true,
           "muted": true,
@@ -82,7 +83,7 @@
           "contentScale": "fit",
           "cornerRadiusDp": 24,
           "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0DC5QZLH7"
+          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0H7SBR4MW"
         },
         {
           "type": "button",
@@ -97,7 +98,7 @@
           "cornerRadiusDp": 16,
           "gravity": "center",
           "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0DC5QZLH7"
+          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0H7SBR4MW"
         },
         {
           "type": "countdown",
